@@ -1,0 +1,29 @@
+# Data & Cache 
+*.parquet
+*.csv
+*.xlsx
+*.h5
+*.pkl
+*.joblib
+data/
+
+# Jupyter Notebook & Colab
+.ipynb_checkpoints/
+
+# Python & Virtual Environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment Variables & Secrets
+.env
+*.secret
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
